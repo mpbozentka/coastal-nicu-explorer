@@ -1,0 +1,362 @@
+[
+  {
+    "rank": 1,
+    "hospitalSystem": "Novant Health New Hanover Regional Medical Center (Betty H. Cameron Women's & Children's Hospital)",
+    "city": "Wilmington",
+    "state": "NC",
+    "regionCategory": "Priority Coastal NC/SC",
+    "lpnHiringAndNicuPathway": {
+      "nicuLevel": "Level III NICU (ranked #3 nationally in Vizient's 2026 pediatric quality cohort)",
+      "inpatientLpnHiring": true,
+      "transferPathway": "Actively hires LPNs into acute med-surg, rehab, and specialty units; strong internal transition into the Novant Nurse Residency and Betty H. Cameron's Level III NICU once RN-licensed."
+    },
+    "tuitionAndBridgeSupport": {
+      "tuitionAssistance": "Up to $5,250/yr (FT) or $2,625/yr (PT) pre-paid directly to school via Future Forward, or standard reimbursement at any accredited college. After 1 yr, the Upward Mobility RN program can cover 100% of nursing school costs plus 1 paid study day/week.",
+      "waitingPeriod": "Day 1 for Future Forward pre-paid portal; 90 days for general tuition reimbursement; 1 year for Upward Mobility RN.",
+      "workCommitment": "No upfront lock-in for standard annual tuition cap; Upward Mobility RN requires completing the Novant RN residency and staying with the system.",
+      "closestBridgeProgram": "Cape Fear Community College (Wilmington, NC) — accelerated LPN-to-ADN track (~10 min from hospital)."
+    },
+    "payVsRentMath": {
+      "startingLpnHourly": "$26–$30/hr",
+      "startingLpnMonthlyGross": "$4,050–$4,680/mo (36 hr/wk)",
+      "newGradRnHourly": "$33–$37/hr",
+      "newGradRnMonthlyGross": "$5,150–$5,770/mo (36 hr/wk)",
+      "avgRent1To2Br": "$1,452 (1BR) / $1,716 (2BR)",
+      "affordabilityTake": "Very manageable on an LPN budget—especially split with a remote-working partner—and comfortable once you bridge to RN."
+    },
+    "realNurseCulture": {
+      "overallVibe": "Mixed-to-positive (3.5/5 Indeed). Nurses love the fast PTO accrual, tuition perks, and unit-level teamwork, especially in Women's & Children's.",
+      "watchOuts": "Post-Novant takeover growing pains: med-surg floors run tight ratios, some units feel cliquey, and internal transfer rules can be bureaucratic."
+    },
+    "coastalLifestyle": {
+      "nearestBeach": "Wrightsville Beach",
+      "beachDriveMinutes": 15,
+      "twentiesCoupleVibe": "Top-tier 20s coastal college town (UNCW)—riverwalk bars, breweries, surf culture, and a lively, walkable downtown without big-city traffic.",
+      "localBankingNote": "Live Oak Bank is headquartered in Wilmington, with strong regional branches (First Citizens, Truist, Wells Fargo)."
+    }
+  },
+  {
+    "rank": 2,
+    "hospitalSystem": "Roper St. Francis Healthcare (Bon Secours St. Francis Hospital)",
+    "city": "Charleston",
+    "state": "SC",
+    "regionCategory": "Priority Coastal NC/SC",
+    "lpnHiringAndNicuPathway": {
+      "nicuLevel": "Level II NICU / Special Care Nursery",
+      "inpatientLpnHiring": true,
+      "transferPathway": "Hires LPNs across inpatient and hospital-based units with a well-liked internal mobility culture; smooth stepping stone into Level II NICU (or an easy lateral move to MUSC's Level IV later)."
+    },
+    "tuitionAndBridgeSupport": {
+      "tuitionAssistance": "Up to $5,250/yr via Guild Education for in-network clinical pathways, with direct upfront funding and 1-on-1 education coaching.",
+      "waitingPeriod": "Day 1 coaching access; verify exact Guild funding start date (typically 90 days–6 months depending on FTE status).",
+      "workCommitment": "Typically 1 year post-reimbursement for standard tuition payouts; Guild in-network direct pay minimizes out-of-pocket risk.",
+      "closestBridgeProgram": "Trident Technical College (North Charleston, SC) — 68-credit LPN-to-ADN bridge (~20 min drive)."
+    },
+    "payVsRentMath": {
+      "startingLpnHourly": "$25–$29/hr",
+      "startingLpnMonthlyGross": "$3,900–$4,520/mo (36 hr/wk)",
+      "newGradRnHourly": "$32–$36/hr",
+      "newGradRnMonthlyGross": "$4,990–$5,620/mo (36 hr/wk)",
+      "avgRent1To2Br": "$1,568–$2,175/mo (cheaper in North Charleston/West Ashley vs. downtown)",
+      "affordabilityTake": "Tight solo in downtown Charleston, but very doable living in West Ashley or North Charleston with two incomes."
+    },
+    "realNurseCulture": {
+      "overallVibe": "Consistently the best bedside culture in Charleston. Nurses praise safer med-surg ratios (often 1:4–1:5), approachable unit managers, and a 'feels like family' vibe.",
+      "watchOuts": "Base pay can trail competitors slightly, tech shortages occasionally force primary nursing, and upper leadership shifted after the Mercy affiliation."
+    },
+    "coastalLifestyle": {
+      "nearestBeach": "Folly Beach",
+      "beachDriveMinutes": 25,
+      "twentiesCoupleVibe": "Elite 20s lifestyle—world-class food scene, rooftop bars, historic charm, and nonstop beach/boat weekends.",
+      "localBankingNote": "Active regional finance hub (SouthState Bank, First Citizens, Truist, Wells Fargo, Bank of America)."
+    }
+  },
+  {
+    "rank": 3,
+    "hospitalSystem": "MUSC Health (MUSC Shawn Jenkins Children's Hospital)",
+    "city": "Charleston",
+    "state": "SC",
+    "regionCategory": "Priority Coastal NC/SC",
+    "lpnHiringAndNicuPathway": {
+      "nicuLevel": "Level IV NICU (82 beds, including private couplet-care rooms for mom + NICU baby)",
+      "inpatientLpnHiring": true,
+      "transferPathway": "The gold standard for NICU prestige in the Carolinas. Hires LPNs across inpatient/clinic units and makes internal department transfers straightforward once you earn your RN."
+    },
+    "tuitionAndBridgeSupport": {
+      "tuitionAssistance": "Employee Tuition Assistance available for MUHA/MUSC team members; historically smaller/stricter than private systems (often requires 6–24 months tenure depending on the scholarship tier).",
+      "waitingPeriod": "6 months to 2 years depending on departmental vs. system-wide scholarship track.",
+      "workCommitment": "Typically 6–12+ months post-funding (prorated by dollar amount granted).",
+      "closestBridgeProgram": "Trident Technical College (North Charleston, SC) — LPN-to-ADN bridge (~15–20 min from downtown campus)."
+    },
+    "payVsRentMath": {
+      "startingLpnHourly": "$24–$28/hr",
+      "startingLpnMonthlyGross": "$3,740–$4,370/mo (36 hr/wk)",
+      "newGradRnHourly": "$31–$35/hr",
+      "newGradRnMonthlyGross": "$4,840–$5,460/mo (36 hr/wk)",
+      "avgRent1To2Br": "$1,568–$2,175/mo (North Charleston/West Ashley vs. peninsula)",
+      "affordabilityTake": "The toughest pay-to-rent squeeze on this list—you're trading some paycheck for an unbeatable Level IV academic NICU resume."
+    },
+    "realNurseCulture": {
+      "overallVibe": "Academic powerhouse (3.6/5 Indeed). Nurses rave about the brand-new children's hospital, Just Culture, and unmatched learning for new grads.",
+      "watchOuts": "Notoriously low pay relative to Charleston rent, high-acuity/busy floors, and brutal downtown parking waitlists (offsite shuttles for your first few years)."
+    },
+    "coastalLifestyle": {
+      "nearestBeach": "Folly Beach / Sullivan's Island",
+      "beachDriveMinutes": 20,
+      "twentiesCoupleVibe": "Unbeatable young-adult social scene—historic downtown, beaches, breweries, live music, and tons of fellow 20-something healthcare/grad-school peers.",
+      "localBankingNote": "Strong regional commercial and wealth-management banking presence across downtown Charleston and Mount Pleasant."
+    }
+  },
+  {
+    "rank": 4,
+    "hospitalSystem": "Trident Health — Summerville Medical Center (HCA Healthcare)",
+    "city": "Summerville (Charleston Metro)",
+    "state": "SC",
+    "regionCategory": "Priority Coastal NC/SC",
+    "lpnHiringAndNicuPathway": {
+      "nicuLevel": "Level III NICU (newly upgraded from Level II in Sept 2024; cares for 22+ week neonates)",
+      "inpatientLpnHiring": true,
+      "transferPathway": "HCA actively uses inpatient LPNs on med-surg/step-down floors and feeds bridging nurses directly into its StaRN new-grad RN residency, including Women's & Level III NICU spots."
+    },
+    "tuitionAndBridgeSupport": {
+      "tuitionAssistance": "Up to $5,250/yr tax-free tuition reimbursement + direct-billing partnership with Galen College of Nursing + $100/mo student loan assistance (FT).",
+      "waitingPeriod": "90 days of continuous employment for HCA education assistance.",
+      "workCommitment": "Standard annual reimbursement carries minimal lock-in; note that HCA's post-grad StaRN RN residency often includes a 2-year unit commitment.",
+      "closestBridgeProgram": "Trident Technical College (North Charleston, SC, ~20 min) or HCA-affiliated Galen College of Nursing."
+    },
+    "payVsRentMath": {
+      "startingLpnHourly": "$25–$29/hr",
+      "startingLpnMonthlyGross": "$3,900–$4,520/mo (36 hr/wk)",
+      "newGradRnHourly": "$32–$36/hr",
+      "newGradRnMonthlyGross": "$4,990–$5,620/mo (36 hr/wk)",
+      "avgRent1To2Br": "$1,568–$1,745/mo (Summerville / Ladson / North Charleston)",
+      "affordabilityTake": "Better math than downtown Charleston—cheaper suburban rent with similar Charleston metro nursing pay."
+    },
+    "realNurseCulture": {
+      "overallVibe": "Solid peer camaraderie and exciting momentum from the brand-new Level III NICU expansion.",
+      "watchOuts": "Classic HCA trade-off: corporate metrics, tighter med-surg staffing ratios, and Meditech charting complaints."
+    },
+    "coastalLifestyle": {
+      "nearestBeach": "Isle of Palms / Folly Beach",
+      "beachDriveMinutes": 45,
+      "twentiesCoupleVibe": "Fast-growing, charming suburban town ('Flowertown') with a cute historic square and easy weekend access to downtown Charleston without downtown prices.",
+      "localBankingNote": "Suburban hub with Charleston's major regional banking employers ~30 minutes south."
+    }
+  },
+  {
+    "rank": 5,
+    "hospitalSystem": "Beaufort Memorial Hospital",
+    "city": "Beaufort (Hilton Head Area)",
+    "state": "SC",
+    "regionCategory": "Priority Coastal NC/SC",
+    "lpnHiringAndNicuPathway": {
+      "nicuLevel": "Level II Nursery / Birthing Center",
+      "inpatientLpnHiring": true,
+      "transferPathway": "Explicitly recruits LPNs into inpatient med-surg, rehab, and acute roles with structured cross-department transfers through its PATH career-ladder program into the Birthing Center/Level II nursery."
+    },
+    "tuitionAndBridgeSupport": {
+      "tuitionAssistance": "Standout PATH scholarship covers accredited ADN/BSN tuition, wage-gap stipends while in class, and even dependent care; plus the local Marmo Family Nursing Scholarship (up to $4,000/semester).",
+      "waitingPeriod": "Available to current employees and even incoming new hires who have accepted employment.",
+      "workCommitment": "PATH scholarships include a post-graduation service commitment at Beaufort Memorial (typically 1–2 years depending on total funding).",
+      "closestBridgeProgram": "Technical College of the Lowcountry (Beaufort, SC) — 3-semester LPN-to-RN Advanced Placement bridge (~5 min from hospital)."
+    },
+    "payVsRentMath": {
+      "startingLpnHourly": "$25–$29/hr",
+      "startingLpnMonthlyGross": "$3,900–$4,520/mo (36 hr/wk)",
+      "newGradRnHourly": "$32–$36/hr",
+      "newGradRnMonthlyGross": "$4,990–$5,620/mo (36 hr/wk)",
+      "avgRent1To2Br": "$1,492 (1BR) / $1,695 (2BR) in Beaufort; $1,450 avg in nearby Port Royal",
+      "affordabilityTake": "Surprisingly strong math—way cheaper than Hilton Head Island ($3,018 avg) while keeping you minutes from the water."
+    },
+    "realNurseCulture": {
+      "overallVibe": "Friendly community-hospital energy (3.5/5 Indeed). Nurses highlight supportive coworkers, waterfront lunch-break views, and generous education/childcare perks.",
+      "watchOuts": "Reviews are split on senior administration and med-surg/PCU workloads during peak volume; smaller hospital means lower neonatal acuity than a Level III/IV."
+    },
+    "coastalLifestyle": {
+      "nearestBeach": "Hunting Island State Park Beach",
+      "beachDriveMinutes": 25,
+      "twentiesCoupleVibe": "Quiet, postcard-pretty Lowcountry town (kayaking, Spanish moss, waterfront dining). Slower nightlife than Charleston/Wilmington, though Savannah and Hilton Head are 45–50 min away.",
+      "localBankingNote": "Small local community banking scene (CoastalStates Bank, SouthState, Truist); limited corporate finance roles."
+    }
+  },
+  {
+    "rank": 6,
+    "hospitalSystem": "Memorial Health University Medical Center (Dwaine & Cynthia Willett Children's Hospital — HCA)",
+    "city": "Savannah",
+    "state": "GA",
+    "regionCategory": "Nearby Benchmark (GA/FL)",
+    "lpnHiringAndNicuPathway": {
+      "nicuLevel": "Level III NICU (regional perinatal tertiary referral center for 24 Southeast GA/Lowcountry counties)",
+      "inpatientLpnHiring": true,
+      "transferPathway": "Hires inpatient LPNs across adult floors and offers a direct internal bridge into HCA's new-grad RN residency and Willett Children's Level III NICU."
+    },
+    "tuitionAndBridgeSupport": {
+      "tuitionAssistance": "Up to $5,250/yr tax-free tuition reimbursement + Galen College of Nursing partnership + $100/mo student loan assistance (FT).",
+      "waitingPeriod": "90 days of continuous employment.",
+      "workCommitment": "Minimal lock-in on standard annual cap; StaRN new-grad RN residency typically carries a 2-year commitment.",
+      "closestBridgeProgram": "Heads up: Savannah Tech does NOT offer an LPN-to-RN bridge until at least 2027. Nearest true bridges are Technical College of the Lowcountry (Bluffton/Beaufort, SC, ~40 min) or Georgia Southern University LPN-to-BSN (~50 min)."
+    },
+    "payVsRentMath": {
+      "startingLpnHourly": "$26–$31/hr",
+      "startingLpnMonthlyGross": "$4,050–$4,840/mo (36 hr/wk)",
+      "newGradRnHourly": "$33–$38/hr",
+      "newGradRnMonthlyGross": "$5,150–$5,930/mo (36 hr/wk)",
+      "avgRent1To2Br": "$1,500–$1,690/mo (Savannah avg $1,690; Pooler $1,802)",
+      "affordabilityTake": "Strong pay-to-rent ratio—Georgia nursing wages are solid and Savannah rent stays noticeably below Charleston."
+    },
+    "realNurseCulture": {
+      "overallVibe": "Tight-knit bedside coworkers and serious Level III NICU clinical experience.",
+      "watchOuts": "Harsh Indeed sentiment on HCA management, high turnover, and heavy staffing ratios—go in with eyes open on workload."
+    },
+    "coastalLifestyle": {
+      "nearestBeach": "Tybee Island",
+      "beachDriveMinutes": 25,
+      "twentiesCoupleVibe": "Artsy, walkable, and fun for 20-somethings—historic squares, SCAD creative energy, great restaurants, and laid-back beach days.",
+      "localBankingNote": "Solid regional retail/commercial banking branches (Truist, Bank of America, Synovus, SouthState) tied to the Port of Savannah economy."
+    }
+  },
+  {
+    "rank": 7,
+    "hospitalSystem": "Baptist Health / Wolfson Children's Hospital",
+    "city": "Jacksonville",
+    "state": "FL",
+    "regionCategory": "Nearby Benchmark (GA/FL)",
+    "lpnHiringAndNicuPathway": {
+      "nicuLevel": "Level IV NICU (Wolfson Children's downtown) + Level III (Baptist South) + Level II (Baptist Clay)",
+      "inpatientLpnHiring": false,
+      "transferPathway": "Important caveat: Magnet status limits LPNs on acute inpatient floors, so LPNs usually start in Baptist's ambulatory, outpatient, or specialty clinics, then transfer internally into Wolfson's elite Level IV NICU after bridging (BSN strongly preferred for Wolfson)."
+    },
+    "tuitionAndBridgeSupport": {
+      "tuitionAssistance": "Tuition reimbursement typically $2,500–$4,500/yr for Baptist Health Jacksonville team members, plus internal LEAP career-development funds.",
+      "waitingPeriod": "Typically 6 months of benefits-eligible service.",
+      "workCommitment": "Typically 1 year of continued employment after reimbursement payout.",
+      "closestBridgeProgram": "Florida State College at Jacksonville (FSCJ) — ACEN-accredited LPN-to-RN A.S. Bridge (3 start dates/yr; requires 6 months post-grad LPN work experience)."
+    },
+    "payVsRentMath": {
+      "startingLpnHourly": "$26–$30/hr",
+      "startingLpnMonthlyGross": "$4,050–$4,680/mo (36 hr/wk)",
+      "newGradRnHourly": "$33–$38/hr",
+      "newGradRnMonthlyGross": "$5,150–$5,930/mo (36 hr/wk)",
+      "avgRent1To2Br": "$1,334 (1BR) / $1,591 (2BR)",
+      "affordabilityTake": "Best overall financial math on the list—low rent, strong RN pay, and zero Florida state income tax."
+    },
+    "realNurseCulture": {
+      "overallVibe": "Highly regarded locally (3.9/5 Indeed for Wolfson). Nurses praise Magnet clinical standards, strong peer teamwork, and high-caliber pediatric/NICU mentorship.",
+      "watchOuts": "Some Wolfson NICU day-shift clique complaints, occasional floating/short-staffing, and strict BSN preference for RNs."
+    },
+    "coastalLifestyle": {
+      "nearestBeach": "Jacksonville Beach / Neptune Beach",
+      "beachDriveMinutes": 25,
+      "twentiesCoupleVibe": "Sprawling, sunny beach-and-brewery metro with great young-professional pockets (Riverside, San Marco, Neptune Beach) and year-round warm weather.",
+      "localBankingNote": "Major Southeast banking & fintech hub—Bank of America, Citigroup, Deutsche Bank, FIS, and VyStar Credit Union all have large regional headquarters/operations here."
+    }
+  },
+  {
+    "rank": 8,
+    "hospitalSystem": "UF Health Jacksonville",
+    "city": "Jacksonville",
+    "state": "FL",
+    "regionCategory": "Nearby Benchmark (GA/FL)",
+    "lpnHiringAndNicuPathway": {
+      "nicuLevel": "48-bed Level III NICU (regional referral center with 24/7 in-house neonatology)",
+      "inpatientLpnHiring": true,
+      "transferPathway": "More open to inpatient LPNs than Magnet-only peers; strong academic safety-net environment with clear internal transfer opportunities into the 48-bed Level III NICU once RN-licensed."
+    },
+    "tuitionAndBridgeSupport": {
+      "tuitionAssistance": "$1,800/fiscal year for Associate/Bachelor's degrees (100% reimbursed for grade C or better + 50% of textbooks).",
+      "waitingPeriod": "6 months of employment (0.5 FTE or above).",
+      "workCommitment": "Must remain actively employed through course completion and reimbursement cycle (pre-approval required).",
+      "closestBridgeProgram": "Florida State College at Jacksonville (FSCJ) — LPN-to-RN A.S. Bridge (~10–15 min from downtown campus)."
+    },
+    "payVsRentMath": {
+      "startingLpnHourly": "$26–$30/hr",
+      "startingLpnMonthlyGross": "$4,050–$4,680/mo (36 hr/wk)",
+      "newGradRnHourly": "$33–$38/hr",
+      "newGradRnMonthlyGross": "$5,150–$5,930/mo (36 hr/wk)",
+      "avgRent1To2Br": "$1,334 (1BR) / $1,591 (2BR)",
+      "affordabilityTake": "Very affordable with no FL income tax, though the $1,800/yr tuition cap means paying more of your bridge out of pocket than at Novant or HCA."
+    },
+    "realNurseCulture": {
+      "overallVibe": "Fast-paced academic trauma/safety-net culture—nurses love the health benefits, family-like unit teamwork, and intense hands-on learning.",
+      "watchOuts": "Heavy patient loads, periodic staffing shortages, and some units still prefer BSN over ADN for certain specialty hires."
+    },
+    "coastalLifestyle": {
+      "nearestBeach": "Atlantic Beach / Jacksonville Beach",
+      "beachDriveMinutes": 25,
+      "twentiesCoupleVibe": "Same sunny, affordable beach-town perks as Baptist/Wolfson, with an easy commute from trendy Riverside/Avondale neighborhoods.",
+      "localBankingNote": "Major banking/fintech hub (Bank of America, Citi, Deutsche Bank, FIS, VyStar) right downtown."
+    }
+  },
+  {
+    "rank": 9,
+    "hospitalSystem": "Grand Strand Medical Center (HCA Healthcare)",
+    "city": "Myrtle Beach",
+    "state": "SC",
+    "regionCategory": "Priority Coastal NC/SC",
+    "lpnHiringAndNicuPathway": {
+      "nicuLevel": "Level II Neonatal Care / NICU + the Grand Strand's only PICU & Maternal-Fetal Medicine program",
+      "inpatientLpnHiring": true,
+      "transferPathway": "Regularly hires inpatient LPNs and feeds into HCA's StaRN RN residency, offering a direct path into Level II NICU, L&D, or the region's only PICU."
+    },
+    "tuitionAndBridgeSupport": {
+      "tuitionAssistance": "Up to $5,250/yr tax-free tuition reimbursement + Galen College of Nursing direct-billing partnership + $100/mo student loan help (FT).",
+      "waitingPeriod": "90 days of continuous employment.",
+      "workCommitment": "Minimal lock-in on annual cap; StaRN new-grad RN residency typically carries a 2-year commitment.",
+      "closestBridgeProgram": "Horry-Georgetown Technical College (Conway/Myrtle Beach, SC) — one of SC's top-ranked LPN-to-RN bridge programs with strong NCLEX pass rates (~20 min drive)."
+    },
+    "payVsRentMath": {
+      "startingLpnHourly": "$25–$29/hr",
+      "startingLpnMonthlyGross": "$3,900–$4,520/mo (36 hr/wk)",
+      "newGradRnHourly": "$32–$36/hr",
+      "newGradRnMonthlyGross": "$4,990–$5,620/mo (36 hr/wk)",
+      "avgRent1To2Br": "$1,390–$1,623/mo",
+      "affordabilityTake": "Easy on the wallet—affordable coastal rent paired with HCA's tuition funding makes bridging financially smooth."
+    },
+    "realNurseCulture": {
+      "overallVibe": "High-acuity regional hub (Level I adult / Level II pediatric trauma) where you'll build clinical confidence fast.",
+      "watchOuts": "Lowest nurse review score in this group (3.1/5 Indeed)—frequent complaints about chronic short-staffing, unsafe ratios, and favoritism."
+    },
+    "coastalLifestyle": {
+      "nearestBeach": "Myrtle Beach / North Myrtle Beach",
+      "beachDriveMinutes": 10,
+      "twentiesCoupleVibe": "Literally minutes from the sand with tons of golf, restaurants, and cheap rent, though summer tourist traffic is heavy and the vibe skews more vacation/retiree than hip 20s.",
+      "localBankingNote": "Standard retail/commercial branches (Truist, Wells Fargo, SouthState, Anderson Brothers Bank); not a corporate banking hub."
+    }
+  },
+  {
+    "rank": 10,
+    "hospitalSystem": "CarolinaEast Medical Center",
+    "city": "New Bern (Morehead City Area)",
+    "state": "NC",
+    "regionCategory": "Priority Coastal NC/SC",
+    "lpnHiringAndNicuPathway": {
+      "nicuLevel": "Women's & Children's Unit (stabilizes high-risk neonates for transfer—no Level II/III NICU on site)",
+      "inpatientLpnHiring": true,
+      "transferPathway": "Actively hires LPNs across inpatient, rehab, OB/GYN, and supplemental pool roles. Great low-cost place to work while bridging, though you'll eventually want to transfer to Novant Wilmington or ECU Health for true Level III/IV NICU acuity."
+    },
+    "tuitionAndBridgeSupport": {
+      "tuitionAssistance": "Offers employee tuition assistance/reimbursement for nursing advancement (verify exact current annual cap with HR; typically smaller than Novant/HCA's $5,250).",
+      "waitingPeriod": "Typically 6–12 months of benefits-eligible service.",
+      "workCommitment": "Typically 1 year post-reimbursement.",
+      "closestBridgeProgram": "Craven Community College (New Bern, NC) — 42-credit LPN-to-ADN Transition Program right in town (~10 min from hospital)."
+    },
+    "payVsRentMath": {
+      "startingLpnHourly": "$25–$29/hr",
+      "startingLpnMonthlyGross": "$3,900–$4,520/mo (36 hr/wk)",
+      "newGradRnHourly": "$31–$36/hr",
+      "newGradRnMonthlyGross": "$4,840–$5,620/mo (36 hr/wk)",
+      "avgRent1To2Br": "$1,356 (1BR) / $1,464 (2BR)",
+      "affordabilityTake": "Lowest rent on the list—super easy to live comfortably and save cash while finishing your RN bridge."
+    },
+    "realNurseCulture": {
+      "overallVibe": "Small-town, community-centered hospital (3.4/5 Indeed) where some units feel warm and family-like.",
+      "watchOuts": "Below-average management scores (2.7/5 Indeed), workload overload complaints, and no true Level II–IV NICU if you want to stay put long-term."
+    },
+    "coastalLifestyle": {
+      "nearestBeach": "Atlantic Beach / Emerald Isle",
+      "beachDriveMinutes": 40,
+      "twentiesCoupleVibe": "Charming, historic riverfront town with a cute downtown, boating, and quiet pace—great if you prefer chill coastal living over big nightlife.",
+      "localBankingNote": "Local retail/community banking only (First Citizens, Truist, Wells Fargo)."
+    }
+  }
+]
